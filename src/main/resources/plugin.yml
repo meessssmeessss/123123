@@ -1,0 +1,86 @@
+name: Basis
+version: 1.0.0
+main: nl.reallife.core.RealLifeCore
+api-version: '1.21'
+softdepend: [WorldEdit, Citizens]
+author: JouwNaam
+
+commands:
+  checksaldo:
+    description: Bekijk je banksaldo
+    usage: /checksaldo
+  maakover:
+    description: Maak geld over naar een andere speler
+    usage: /maakover <speler> <bedrag>
+  plotmaak:
+    description: Maak een plot van je WorldEdit-selectie
+    usage: /plotmaak <naam>
+  plotadd:
+    description: Voeg een speler toe aan een plot
+    usage: /plotadd <naam> <speler>
+  plotremove:
+    description: Verwijder een speler van een plot
+    usage: /plotremove <naam> <speler>
+  plotdelete:
+    description: Verwijder een plot volledig
+    usage: /plotdelete <naam>
+  plotinfo:
+    description: Bekijk informatie van het plot waar je op staat
+    usage: /plotinfo
+  sportzonemaken:
+    description: Maak de sportzone van je WorldEdit-selectie
+    usage: /sportzonemaken
+  sport:
+    description: Begin met sporten om je fitheid te verhogen
+    usage: /sport
+  zetfitheid:
+    description: Zet de fitheid van een speler
+    usage: /zetfitheid <speler> <waarde>
+  zetprefix:
+    description: Zet je chat-prefix
+    usage: /zetprefix <prefix>
+  zetstadnaam:
+    description: Wijzig de stadsnaam op het scoreboard
+    usage: /zetstadnaam <naam>
+  zetscoreboardkleur:
+    description: Wijzig de kleur van het scoreboard
+    usage: /zetscoreboardkleur <kleurcode>
+  scoreboard:
+    description: Zet je scoreboard aan of uit
+    usage: /scoreboard
+  geefperms:
+    description: Geef een speler een permissiegroep
+    usage: /geefperms <groep> <speler>
+  delperms:
+    description: Ontneem een speler een permissiegroep
+    usage: /delperms <groep> <speler>
+  handboei:
+    description: Boei of ontboei een speler binnen 5 blokken
+    usage: /handboei <speler>
+  doorzoek:
+    description: Doorzoek de inventory van een speler binnen 5 blokken
+    usage: /doorzoek <speler>
+  gevangenis:
+    description: Stuur een speler naar een cel voor een bepaalde tijd
+    usage: /gevangenis <celnummer> <speler> <minuten>
+  maakcel:
+    description: Maak een gevangeniscel op je huidige locatie
+    usage: /maakcel <naam>
+  spawnwietverkoop:
+    description: Spawn de wietverkoop-NPC (vereist Citizens)
+    usage: /spawnwietverkoop
+  spawnplofkraakverkoop:
+    description: Spawn de plofkraakverkoop-NPC (vereist Citizens)
+    usage: /spawnplofkraakverkoop
+
+permissions:
+  reallife.plot.beheer:
+    default: false
+  reallife.fitheid.beheer:
+    default: false
+  reallife.prefix.beheer:
+    default: false
+  reallife.scoreboard.beheer:
+    default: op
+  reallife.politie:
+    default: false

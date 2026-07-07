@@ -1,0 +1,29 @@
+# ReallifeCore configuratie
+
+scoreboard:
+  stadnaam: "MijnStad"
+  # Kleurcode voor de stadsnaam (bold + kleur), bv &8&l
+  stadnaam-kleur: "&8&l"
+  # Kleurcode voor de rest van de informatie
+  info-kleur: "&7"
+
+fitheid:
+  start: 50
+  max: 200
+  # Aantal blokken lopen voordat je 1 punt fitheid krijgt (willekeurig tussen deze twee waarden)
+  blokken-per-punt-min: 2500
+  blokken-per-punt-max: 5000
+  # Duur van /sport in seconden
+  sport-duur: 30
+  # Fitheid die je krijgt per succesvolle /sport sessie (willekeurig tussen 0 en 2)
+  sport-cooldown: 60
+  # Cooldown per waterbottle in minuten
+  waterbottle-cooldown-minuten: 15
+
+economie:
+  start-saldo: 50000
+  waarden:
+    IRON_NUGGET: 100
+    IRON_INGOT: 1000
+
+prefix-kleur: "&7"
